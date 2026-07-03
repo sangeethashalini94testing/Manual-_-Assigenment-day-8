@@ -1,0 +1,69 @@
+1) What are the Advantages and Disadvantages of White Box Testing?
+
+
+ Advantages of White Box Testing
+  
+  Thorough Code Coverage – Since the tester can see the internal code, every line, branch, and path can be tested, leading to more complete testing.
+
+  Early Defect Detection – Bugs, logic errors, and typos in code can be found early, even before the software is fully built.
+
+  Code Optimization – Testers can spot unnecessary code, dead code, or inefficient logic and help developers clean it up.
+
+  Helps Remove Hidden Errors – Since internal logic is visible, hidden errors (like broken loops or incorrect conditions) are easier to catch.
+
+  Better Test Case Design – Test cases can be designed based on actual code structure, making them more accurate and effective.
+
+  Supports Automation – Since it deals directly with code, it integrates well with automated testing tools and CI/CD pipelines.
+
+  Improves Code Quality – Encourages good coding practices since developers know the code will be examined closely.
+
+
+Disadvantages of White Box Testing
+
+   Requires Programming Knowledge – Testers must understand the code (Java, Python, etc.), so testers without coding skills cannot perform it.
+
+   Time-Consuming – Going through every line/path of code takes a lot of time, especially for large applications.
+
+   Expensive – Needs skilled testers (often developers) and specialized tools, which increases cost.
+
+  Cannot Catch Missing Functionality – Since it focuses on existing code, it may miss features that were never implemented (requirement gaps).
+
+  Not User-Focused – It doesn't test the software from an end-user's perspective, so usability issues may be missed.
+
+  Complex for Large Systems – As applications grow bigger, testing every path becomes very difficult and impractical.
+
+  Maintenance Overhead – If code changes frequently, test cases need to be updated often, adding extra work.
+
+
+  2) What is Statement Coverage and Path Coverage?
+
+   
+  Statement Coverage
+  
+Definition: A testing technique that checks whether every executable statement (line of code) in the program has been executed at least once by your test cases.
+Goal: Make sure no line of code is left untested.
+
+Formula:
+Statement Coverage = (Number of statements executed / Total number of statements) × 100
+
+int a = 10, b = 20;
+if (a > b) {
+    System.out.println("A is greater");   // Statement 1
+} else {
+    System.out.println("B is greater");   // Statement 2
+}
+
+Path Coverage
+
+Definition: A more thorough technique that checks whether every possible path (route) through the code — including all combinations of branches, loops, and conditions — has been executed.
+Goal: Test every unique flow the program could take, not just every line.
+
+Formula :
+  if (a > b) {
+    System.out.println("A is greater");   // Path 1
+} else {
+    System.out.println("B is greater");   // Path 2
+}
+
+
+
